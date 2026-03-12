@@ -1,0 +1,56 @@
+#Exercise 1
+print("Hello world\nHello world\nHello world\nHello world")
+
+#Exercise 2
+
+print((99**3)*8)
+
+# Exercise 3
+
+print(5 < 3)
+print(3 == 3)
+print(3 == "3")
+print(3 > 3)
+print("Hello" == "hello")
+
+#Exercise 4
+
+computer_brand = "Dell"
+print(f"I have a {computer_brand} computer")
+
+#Exercise 5
+name = "Avi"
+age = "41"
+shoe_size = "41"
+info = (f" My name is {name}, I am {age} years old, my shoe size is {shoe_size}")
+print (info)
+
+#Exercise 6
+a = 2
+b = 1
+if a > b:
+    print("Hello World")
+
+#Exercise 7
+user_input = input("Enter an integer: ")
+number = int(user_input)
+if number % 2 == 0:
+    print(f"The number {number} is Even.")
+else:
+    print(f"The number {number} is Odd.")
+
+#Exercise 8
+user_name = input("Enter your name:")
+name= "Avi"
+if user_name == name:
+    print("Cool, also my name is Avi")
+else:
+    print (f"Nice to meet with you {user_name}")
+
+#Exercise 9
+user_height = int(input("Please write how long you are in cms?"))
+
+if user_height > 145:
+    print("You are tall enough to ride.")
+else:
+    print("You need to grow some more to ride.")
